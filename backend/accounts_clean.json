@@ -1,0 +1,1 @@
+﻿[{"id":1,"accountNumber":"a628188c","balance":4000.0,"user":{"id":12,"username":"user3","password":"password","email":"user3@test.com","phoneNumber":"33333333","role":"CUSTOMER"}},{"id":2,"accountNumber":"4d4a23a1","balance":1000.0,"user":{"id":13,"username":"user4","password":"password","email":"user4@test.com","phoneNumber":"44444444","role":"CUSTOMER"}}]
