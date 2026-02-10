@@ -50,7 +50,7 @@ const UserDashboard = ({ user }) => {
                         <Wallet size={32} color="#6366f1" />
                         <div>
                             <p style={{ color: '#94a3b8', fontSize: '0.875rem' }}>Current Balance</p>
-                            <h1 style={{ fontSize: '2.5rem' }}>${account.balance.toFixed(2)}</h1>
+                            <h1 style={{ fontSize: '2.5rem' }}>₹{account.balance.toFixed(2)}</h1>
                         </div>
                     </div>
                     <p style={{ color: '#94a3b8' }}>Account: {account.accountNumber}</p>
@@ -114,7 +114,7 @@ const UserDashboard = ({ user }) => {
                                         <td style={{ padding: '0.75rem 0' }}>
                                             {tx.type} {tx.targetAccountNumber && `(to ${tx.targetAccountNumber})`}
                                         </td>
-                                        <td style={{ padding: '0.75rem 0' }}>${tx.amount.toFixed(2)}</td>
+                                        <td style={{ padding: '0.75rem 0' }}>₹{tx.amount.toFixed(2)}</td>
                                         <td style={{ padding: '0.75rem 0' }}>
                                             <span className={`badge badge-${tx.status.toLowerCase()}`}>{tx.status}</span>
                                         </td>

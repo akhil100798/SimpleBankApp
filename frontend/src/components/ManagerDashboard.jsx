@@ -81,7 +81,7 @@ const ManagerDashboard = () => {
                                         <tr key={tx.id} style={{ borderBottom: '1px solid var(--glass-border)' }}>
                                             <td style={{ padding: '1rem' }}>{tx.account.user.username}</td>
                                             <td style={{ padding: '1rem' }}>{tx.account.accountNumber}</td>
-                                            <td style={{ padding: '1rem' }}>${tx.amount.toFixed(2)}</td>
+                                            <td style={{ padding: '1rem' }}>₹{tx.amount.toFixed(2)}</td>
                                             <td style={{ padding: '1rem' }}>
                                                 <span className={`badge badge-${tx.type === 'CREDIT' ? 'approved' : 'rejected'}`}>
                                                     {tx.type}
@@ -128,7 +128,7 @@ const ManagerDashboard = () => {
                                     <tr key={acc.id} style={{ borderBottom: '1px solid var(--glass-border)' }}>
                                         <td style={{ padding: '1rem' }}>{acc.user.username}</td>
                                         <td style={{ padding: '1rem' }}>{acc.accountNumber}</td>
-                                        <td style={{ padding: '1rem' }}>${acc.balance.toFixed(2)}</td>
+                                        <td style={{ padding: '1rem' }}>₹{acc.balance.toFixed(2)}</td>
                                         <td style={{ padding: '1rem' }}>
                                             {selectedAccount === acc.accountNumber ? (
                                                 <div style={{ display: 'flex', gap: '0.5rem' }}>

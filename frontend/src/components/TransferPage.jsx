@@ -50,7 +50,7 @@ const TransferPage = ({ user }) => {
                         />
                     </div>
                     <div className="input-group">
-                        <label>Amount ($)</label>
+                        <label>Amount (₹)</label>
                         <input
                             type="number"
                             placeholder="0.00"
